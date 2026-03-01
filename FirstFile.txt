@@ -1,0 +1,5 @@
+Hello , it is a working directory . if i will open this file as gitbash and will write the command :
+
+git init 
+
+it will become the git repo
